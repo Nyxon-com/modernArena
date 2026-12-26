@@ -1,4 +1,8 @@
+![modernArena: instanced arenas and dungeons for MythicMobs](.github/banner.jpg)
+
 # modernArena
+
+**[Start an arena in your browser](https://nyxon-dun.vercel.app/minecraft#arena)**, no download needed.
 
 Instanced arenas and dungeons for Paper, separate from modernCore. An unloaded template is copied to `arena_<boss>_<slot>` or `dungeon_<id>_<slot>`. Then party, queue, kills, and milestones in SQL.
 
@@ -20,7 +24,7 @@ Package `com.modern.arena`. Repository `Nyxon-com/modernArena`.
 3. On Core: `worlds.ignore-prefixes: ["arena_", "dungeon_"]`. Multiverse must not auto-import those worlds.
 4. Production with a lot of kills: `storage.yml` → `type: mysql` (or `mariadb`). SQLite is for tests.
 
-Build: `gradlew.bat shadowJar` → `build/libs/modernArena-1.0.0.jar`.
+Build: `./gradlew shadowJar` (`gradlew.bat` on Windows) → `build/libs/modernArena-1.0.0.jar`.
 
 ## Commands
 
