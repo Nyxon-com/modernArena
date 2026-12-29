@@ -126,7 +126,6 @@ Heap `-Xmx5G`. Keep templates small. Dungeon walls are a tight cuboid. Productio
 
 In-game editor, shop, AMA waves, spectator, party chat, friendly fire, a PlaceholderAPI expansion, a Java dependency on Core, third-party hologram plugins, a MythicDungeons editor.
 
-Cursor guide (Java flows, hotspots, conventions): `AGENTS.md`.
 
 ## License
 
